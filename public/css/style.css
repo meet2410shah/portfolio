@@ -228,6 +228,9 @@ color-light-blue: #222242;
 .servBox:hover > .description {
   color: #f3f3f3;
 }
+.servBox:hover > .cms {
+  fill: #dfdfdf;
+}
 .servContainer {
   display: flex;
   justify-content: space-around;
@@ -354,6 +357,7 @@ color-light-blue: #222242;
   height: 100px;
   width: 100px;
   display: block;
+  transition: 0.1s ease all;
 }
 @keyframes shake {
   0% {
