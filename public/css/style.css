@@ -475,7 +475,7 @@ color-light-blue: #222242;
   }
   .servBox {
     box-sizing: border-box;
-    height: 300px;
+    min-height: 300px;
     width: 300px;
   }
   .coverImage {
