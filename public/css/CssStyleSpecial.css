@@ -1,0 +1,294 @@
+.text-center {
+    text-align: center;
+}
+.sub-title {
+    font-size: 1.8rem;
+}
+.title {
+    font-size: 5.8ex;
+    padding: 20px 0;
+}
+
+/* Dark Themes */
+/* Dark Theme-0 */
+.dark-theme-0 {
+    color: #e9e9e9;
+}
+.dark-theme-0:hover {
+    color: #ffffff;
+}
+.dark-theme-0-nohover {
+    color: #e9e9e9;
+}
+/* End Dark Theme-0 */
+
+/* Dark Theme-1 */
+.dark-theme-1 {
+    color: #d9d9d9;
+}
+.dark-theme-1:hover {
+    color: #ffffff;
+}
+.dark-theme-1-nohover {
+    color: #d9d9d9;
+}
+/* End Dark Theme-1 */
+
+/* Dark Theme-2 */
+.dark-theme-2 {
+    color: #c3c3c3;
+}
+.dark-theme-2:hover {
+    color: #ffffff;
+}
+.dark-theme-2-nohover {
+    color: #c3c3c3;
+}
+/* End Dark Theme-2 */
+
+/* Dark Theme-3 */
+.dark-theme-3 {
+    color: #a3a3a3;
+}
+.dark-theme-3:hover {
+    color: #ffffff;
+}
+.dark-theme-3-nohover {
+    color: #a3a3a3;
+}
+/* End Dark Theme-3 */
+/* Padding and Margin */
+.p-0 {
+    padding: 50px !important;
+}
+.p-1 {
+    padding: 40px !important;
+}
+.p-2 {
+    padding: 30px !important;
+}
+.p-3 {
+    padding: 20px !important;
+}
+.p-4 {
+    padding: 10px !important;
+}
+.pt-0 {
+    padding-top: 50px !important;
+}
+.pt-1 {
+    padding-top: 40px !important;
+}
+.pt-2 {
+    padding-top: 30px !important;
+}
+.pt-3 {
+    padding-top: 20px !important;
+}
+.pt-4 {
+    padding-top: 10px !important;
+}
+.pb-0 {
+    padding-bottom: 50px !important;
+}
+.pb-1 {
+    padding-bottom: 40px !important;
+}
+.pb-2 {
+    padding-bottom: 30px !important;
+}
+.pb-3 {
+    padding-bottom: 20px !important;
+}
+.pb-4 {
+    padding-bottom: 10px !important; 
+}
+.pr-0 {
+    padding-right: 50px !important;
+}
+.pr-1 {
+    padding-right: 40px !important;
+}
+.pr-2 {
+    padding-right: 30px !important;
+}
+.pr-3 {
+    padding-right: 20px !important;
+}
+.pr-4 {
+    padding-right: 10px !important;
+}
+.pl-0 {
+    padding-left: 50px !important;
+}
+.pl-1 {
+    padding-left: 40px !important;
+}
+.pl-2 {
+    padding-left: 30px !important;
+}
+.pl-3 {
+    padding-left: 20px !important;
+}
+.pl-4 {
+    padding-left: 10px !important;
+}
+
+
+
+.m-0 {
+    margin: 50px !important;
+}
+.m-1 {
+    margin: 40px !important;
+}
+.m-2 {
+    margin: 30px !important;
+}
+.m-3 {
+    margin: 20px !important;
+}
+.m-4 {
+    margin: 10px !important;
+}
+.mt-0 {
+    margin-top: 50px !important;
+}
+.mt-1 {
+    margin-top: 40px !important;
+}
+.mt-2 {
+    margin-top: 30px !important;
+}
+.mt-3 {
+    margin-top: 20px !important;
+}
+.mt-4 {
+    margin-top: 10px !important;
+}
+.mb-0 {
+    margin-bottom: 50px !important;
+}
+.mb-1 {
+    margin-bottom: 40px !important;
+}
+.mb-2 {
+    margin-bottom: 30px !important;
+}
+.mb-3 {
+    margin-bottom: 20px !important;
+}
+.mb-4 {
+    margin-bottom: 10px !important; 
+}
+.mr-0 {
+    margin-right: 50px !important;
+}
+.mr-1 {
+    margin-right: 40px !important;
+}
+.mr-2 {
+    margin-right: 30px !important;
+}
+.mr-3 {
+    margin-right: 20px !important;
+}
+.mr-4 {
+    margin-right: 10px !important;
+}
+.ml-0 {
+    margin-left: 50px !important;
+}
+.ml-1 {
+    margin-left: 40px !important;
+}
+.ml-2 {
+    margin-left: 30px !important;
+}
+.ml-3 {
+    margin-left: 20px !important;
+}
+.ml-4 {
+    margin-left: 10px !important;
+}
+.m-auto {
+    margin: auto;
+}
+
+
+
+
+/* Text Areas to write description */
+.text {
+    font-size: 24px !important;
+}
+.text-small {
+    font-size: 18px !important;
+}
+
+/* Shadow */
+.noon {
+    box-shadow: 0 0 5px #000000;
+}
+.noon-top {
+    box-shadow: 0 0 10px #000000;
+}
+.noon-top:hover {
+    box-shadow: 0 0 10px #000000;
+}
+.noon-top-up {
+    box-shadow: 0 0 10px #000000;
+}
+.noon-top-up:hover {
+    box-shadow: 0 0 15px #202020;
+}
+.noon-top-down {
+    box-shadow: 0 0 10px #505050;
+}
+.noon-top-down:hover {
+    box-shadow: 0 0 5px #000000;
+}
+.noon-bottom {
+    box-shadow: 0 0 2px #000000;
+}
+.noon-bottom {
+    box-shadow: 0 0 1px #000000;
+}
+.noon-bottom:hover {
+    box-shadow: 0 0 2px #000000;
+}
+.noon-bottom-up {
+    box-shadow: 0 0 2px #000000;
+}
+.noon-bottom-up:hover {
+    box-shadow: 0 0 5px #202020;
+}
+.noon-bottom-down {
+    box-shadow: 0 0 2px #505050;
+}
+.noon-bottom-down:hover {
+    box-shadow: 0 0 1px #000000;
+}
+
+.morning {
+    box-shadow: -5px 0 5px black;
+}
+.morning-top-0 {
+    box-shadow: -30px 0 15px black;
+}
+.morning-top-1 {
+    box-shadow: -25px 0 15px black;
+}
+.morning-top-2 {
+    box-shadow: -20px 0 10px black;
+}
+.morning-top-3 {
+    box-shadow: -15px 0 10px black;
+}
+.morning-bottom {
+    box-shadow: -2px 0 2px black;
+}
+
+.evening {
+    box-shadow: 15px 0 5px black;
+}

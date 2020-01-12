@@ -1,0 +1,481 @@
+/*
+color-light-blue: #222242; 
+
+*/
+.theme-color {
+  color: #222242;
+}
+.titleBlock {
+  background-color: #222242;
+  padding: 10px 0px;
+}
+* {
+  padding: 0;
+  margin: 0;
+  font-family: "Open Sans", sans-serif;
+}
+.containerMain {
+  background-color: #f5f4f5;
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+}
+/* Cover Image*/
+.coverImage {
+  background-image: url("../images/cover.jpg");
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-position: top;
+  background-attachment: fixed;
+  height: 60vh;
+  width: 100%;
+  top: 0px;
+}
+.layer {
+  position: absolute;
+  top: 0;
+  background-color: black;
+  height: 60vh;
+  width: 100%;
+  opacity: 0.5;
+  transition: 0.4s ease all;
+}
+.coverImage:hover .layer {
+  opacity: 0.6;
+}
+.coverContent {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  padding: 20px;
+}
+/* End Cover Image*/
+.intro {
+  padding: 20px 0px;
+  margin: auto;
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 40px;
+}
+.discriptionBox {
+  width: 270px;
+  text-align: end;
+  margin-top: 30px;
+  line-height: 26px;
+}
+.discriptionTitle {
+  margin-top: 10px;
+  font-size: 30px;
+}
+.subText {
+  color: grey;
+  margin-bottom: 20px;
+}
+.interestBox {
+  height: 350px;
+  width: 300px;
+  padding: 20px 40px;
+}
+.imageBox {
+  height: 350px;
+  width: 380px;
+  padding: 20px 40px;
+}
+.interest {
+  text-align: center;
+  font-size: 18px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  color: grey;
+}
+.line {
+  width: 40px;
+  margin-bottom: 20px;
+  margin-top: 10px;
+  border: 2px solid grey;
+  border-radius: 2px;
+  transition: 0.4s ease all;
+}
+.interest:hover > .line {
+  border-color: #222242;
+  width: 50px;
+}
+.interest:hover {
+  color: black;
+}
+.interestTitle {
+  text-align: center;
+  font-size: 30px;
+  margin-bottom: 10px;
+}
+
+/* Contact */
+.contact {
+  height: 75px;
+  width: 75px;
+  border-radius: 50%;
+  font-size: 35px;
+  transition: 0.4s ease all;
+  color: white;
+  background-color: #222242;
+  box-shadow: 0 0 5px black;
+  z-index: 3;
+  padding: 0px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-right: 20px;
+}
+.contactBlock {
+  display: flex;
+  flex-direction: row;
+  align-content: center;
+  align-items: center;
+  font-size: 16px;
+  width: 300px;
+  height: 150px;
+  margin-left: 350px;
+  margin: auto;
+}
+.contactInfo {
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
+  background-color: #a2a2a2;
+  height: 180px;
+  margin-bottom: 40px;
+  padding: 0 100px;
+  box-shadow: 0 0 10px #000000;
+}
+.contactTitle {
+  margin-bottom: 10px;
+}
+.contactRight {
+  display: flex;
+  flex-direction: column;
+  align-items: start;
+  justify-content: start;
+  width: 200px;
+}
+/*
+* Style Sheet for Services Page
+*/
+.services {
+  background-color: #e3e3e3;
+  width: 100vw;
+  padding: 50px 0px;
+  margin: 20px 0px;
+}
+
+/* Subtitle CSS
+.subTitle {
+  font-size: 16px;
+  text-align: center;
+  color: #c3c3c3;
+  transition-duration: 0.1s;
+  -webkit-transition-duration: 0.1s;
+}
+.subTitle:hover {
+  color: #ffffff;
+}
+ Title CSS
+.title {
+  font-size: 36px;
+  text-align: center;
+  color: #d9d9d9;
+}
+.title:hover {
+  color: #ffffff;
+} */
+/* Underline for title CSS*/
+.underline {
+  border: 2px solid #d9d9d9;
+  width: 100px;
+  margin: 10px auto;
+  transition-duration: 0.4s;
+  -webkit-transition-duration: 0.4s;
+}
+.title:hover > .underline {
+  width: 160px;
+  border-color: #ffffff;
+}
+/* Description CSS */
+.description {
+  padding: 15px 10%;
+  margin: 0 auto;
+  font-size: 18px;
+}
+.servBox {
+  box-sizing: border-box;
+  min-height: 400px;
+  width: 350px;
+  padding: 20px;
+  color: #5d5d5d;
+  transition-duration: 0.2s;
+}
+.servBox:hover {
+  background-color: #333353;
+  color: #d3d3d3;
+}
+.servBox > .description {
+  color: #5c5c5c;
+  transition-duration: 0.2s;
+  -webkit-transition-duration: 0.2s;
+}
+.servBox:hover > .description {
+  color: #f3f3f3;
+}
+.servContainer {
+  display: flex;
+  justify-content: space-around;
+  margin-top: 60px;
+}
+.price {
+  border: 1px solid #5d5d5d;
+  margin: 40px 20px;
+  border-radius: 10px;
+  padding: 5px;
+  position: relative;
+  bottom: 10px;
+}
+.price:hover {
+  border-color: #f5f4f5;
+  box-shadow: 0px 0px 1px 1px #aaa;
+}
+
+/*My button*/
+.mybtn {
+  border: 1px solid #5d5d5d;
+  margin: 40px 20px;
+  border-radius: 10px;
+  padding: 15px 5px;
+  position: relative;
+  bottom: 10px;
+  transition: 0.2s ease all;
+}
+.btn-link {
+  text-decoration: none;
+  color: #000000;
+}
+.btn-link:hover {
+  text-decoration: none;
+  color: #fff;
+}
+.mybtn:hover {
+  border-color: #000;
+  background-color: #333353;
+  box-shadow: 0px 0px 1px 1px #aaa;
+}
+.sidenav {
+  height: 100%;
+  width: 0;
+  position: fixed;
+  z-index: 1;
+  top: 0;
+  left: 0;
+  background-color: #222242;
+  overflow-x: hidden;
+  transition: 0.5s;
+  padding-top: 60px;
+  box-shadow: 0px 0px 5px #aaa;
+}
+
+.sidenav a {
+  padding: 8px 8px 8px 32px;
+  text-decoration: none;
+  font-size: 25px;
+  color: #818181;
+  display: block;
+  transition: 0.3s;
+}
+
+.sidenav a:hover {
+  color: #f1f1f1;
+}
+
+.sidenav .closebtn {
+  position: absolute;
+  top: 0;
+  right: 25px;
+  font-size: 36px;
+  margin-left: 50px;
+}
+
+.eachDev {
+  box-sizing: border-box;
+  border: 1px solid black;
+  margin: 50px;
+  border-radius: 15px;
+  transition: 0.1s ease all;
+}
+
+.eachDev:hover {
+  background-color: grey;
+  color: white;
+}
+
+#main {
+  transition: margin-left 0.5s;
+}
+
+.originalPrice {
+  text-decoration: line-through;
+}
+.discount {
+  font-size: 30px;
+}
+.circleFace {
+  height: 150px;
+  width: 150px;
+  border-radius: 50%;
+  overflow: hidden;
+  position: sticky;
+  top: 10px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.circleFace-small {
+  height: 50px;
+  width: 50px;
+  border-radius: 50%;
+  overflow: hidden;
+  position: sticky;
+  top: 10px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.cms {
+  margin-top: 20px !important;
+  height: 100px;
+  width: 100px;
+  display: block;
+}
+@keyframes shake {
+  0% {
+    transform: rotateX(0deg);
+    transform: rotateY(0deg);
+    transform: rotateZ(0deg);
+  }
+  25% {
+    transform: rotateX(2deg);
+    transform: rotateY(2deg);
+    transform: rotateZ(2deg);
+  }
+  50% {
+    transform: rotateX(0deg);
+    transform: rotateY(0deg);
+    transform: rotateZ(0deg);
+  }
+  75% {
+    transform: rotateX(-2deg);
+    transform: rotateY(-2deg);
+    transform: rotateZ(-2deg);
+  }
+  100% {
+    transform: rotateX(0deg);
+    transform: rotateY(0deg);
+    transform: rotateZ(0deg);
+  }
+}
+.servBoxTitle {
+  font-size: 24px;
+  margin: 10px 0;
+  text-align: center;
+}
+.footer {
+  height: 40px;
+  background-color: #222242;
+  display: flex;
+  flex-direction: row-reverse;
+  justify-content: space-between;
+  width: 100%;
+}
+.copyright {
+  color: white;
+  font-size: 18px;
+}
+.Author {
+  color: white;
+}
+
+@media only screen and (max-width: 426px) {
+  .intro {
+    padding: 30px 20px;
+    display: block;
+  }
+  .discriptionBox {
+    width: 100%;
+    text-align: center;
+    margin-top: 10px;
+  }
+  .box {
+    display: none;
+  }
+  .discriptionTitle {
+    margin: 10px 0px;
+  }
+}
+@media only screen and (max-width: 426px) {
+  .contactInfo {
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    background-color: #a2a2a2;
+    height: 200px;
+    margin-bottom: 40px;
+    padding: 0 100px;
+    box-shadow: 0 0 10px #000000;
+  }
+  .contactTitle {
+    margin-bottom: 10px;
+  }
+  .contactRight {
+    display: flex;
+    flex-direction: column;
+    align-items: start;
+    justify-content: start;
+    width: 200px;
+  }
+  .services {
+    background-color: white;
+    margin-bottom: 400px;
+    padding: 50px 0px;
+  }
+  .servTitle {
+    font-size: 16px;
+    text-align: center;
+    color: grey;
+  }
+  .servTitle2 {
+    font-size: 36px;
+    text-align: center;
+    color: black;
+    padding: 0 250px;
+  }
+  .servText {
+    padding-top: 20px;
+    width: 800px;
+    margin: 0 auto;
+    text-align: center;
+    color: grey;
+  }
+  .servContainer {
+    display: flex;
+    justify-content: space-around;
+    margin-top: 60px;
+  }
+  .servBox {
+    box-sizing: border-box;
+    height: 300px;
+    width: 300px;
+  }
+  .coverImage {
+    position: relative;
+    height: 60vh;
+  }
+}

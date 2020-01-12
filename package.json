@@ -1,0 +1,30 @@
+{
+  "name": "meet2410shah",
+  "version": "1.0.0",
+  "description": "My Personal App",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/meet2410shah/meet2410shah.git"
+  },
+  "keywords": [
+    "Meet",
+    "Shah",
+    "Portfolio",
+    "Web",
+    "App"
+  ],
+  "author": "MEET",
+  "license": "MIT",
+  "bugs": {
+    "url": "https://github.com/meet2410shah/meet2410shah/issues"
+  },
+  "homepage": "https://github.com/meet2410shah/meet2410shah#readme",
+  "dependencies": {
+    "ejs": "^3.0.1",
+    "express": "^4.17.1"
+  }
+}
