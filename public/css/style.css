@@ -136,8 +136,6 @@ color-light-blue: #222242;
   font-size: 16px;
   width: 300px;
   height: 150px;
-  margin-left: 350px;
-  margin: auto;
 }
 .contactInfo {
   display: flex;
@@ -165,7 +163,7 @@ color-light-blue: #222242;
 .services {
   background-color: #e3e3e3;
   width: 100vw;
-  padding: 50px 0px;
+  padding: 30px 0px;
   margin: 20px 0px;
 }
 
@@ -422,14 +420,12 @@ color-light-blue: #222242;
   .discriptionTitle {
     margin: 10px 0px;
   }
-}
-@media only screen and (max-width: 426px) {
   .contactInfo {
     display: flex;
     align-items: center;
     justify-content: space-around;
     background-color: #a2a2a2;
-    height: 200px;
+    height: 500px;
     margin-bottom: 40px;
     padding: 0 100px;
     box-shadow: 0 0 10px #000000;
@@ -476,6 +472,7 @@ color-light-blue: #222242;
     box-sizing: border-box;
     min-height: 300px;
     width: 300px;
+    margin-bottom: 30px !important;
   }
   .coverImage {
     position: relative;
