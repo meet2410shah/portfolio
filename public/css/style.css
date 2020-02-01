@@ -1,56 +1,78 @@
-/*
-color-light-blue: #222242; 
-*/
-.theme-color {
-  color: #222242;
-}
-.titleBlock {
-  background-color: #222242;
-  padding: 10px 0px;
-}
+/* Default Configuration */
 * {
   padding: 0;
   margin: 0;
   font-family: "Open Sans", sans-serif;
 }
-.containerMain {
-  background-color: #f5f4f5;
-  width: 100%;
-  display: flex;
-  flex-direction: column;
+
+/* Theme Colors Declaration */
+.theme-color-dark {
+  color: #222242;
+}
+.theme-color-light {
+  color: #a9a9a9;
+}
+
+/* Main Container */
+.main-container {
   overflow: hidden;
 }
-/* Cover Image*/
-.coverImage {
+
+/* Cover Image */
+.cover-image {
   background-image: url("../images/cover.jpg");
   background-size: cover;
   background-repeat: no-repeat;
   background-position: top;
   background-attachment: fixed;
   height: 60vh;
-  width: 100%;
+  width: 100vw;
   top: 0px;
 }
-.layer {
-  position: absolute;
-  top: 0;
+.cover-layer {
   background-color: black;
   height: 60vh;
-  width: 100%;
+  width: 100vw;
   opacity: 0.5;
   transition: 0.4s ease all;
 }
-.coverImage:hover .layer {
+.cover-image:hover .cover-layer {
   opacity: 0.6;
 }
-.coverContent {
+.cover-content {
   position: absolute;
   top: 0;
   left: 0;
   width: 100%;
   padding: 20px;
 }
-/* End Cover Image*/
+
+/* Text Alignment */
+.intro-text-alignment {
+  text-align: right;
+}
+@media only screen and (max-width: 768px) {
+  .intro-text-alignment {
+    text-align: center;
+  }
+}
+
+/* Title and Sub-Title for introduction */
+.intro-title {
+  font-size: 30px;
+  margin-top: 10px;
+}
+.intro-sub-title {
+  color: #a9a9a9;
+  margin-bottom: 20px;
+}
+
+/* Title Block */
+.titleBlock {
+  background-color: #222242;
+  padding: 10px 0px;
+}
+
 .intro {
   padding: 20px 0px;
   margin: auto;
@@ -63,14 +85,6 @@ color-light-blue: #222242;
   text-align: end;
   margin-top: 30px;
   line-height: 26px;
-}
-.discriptionTitle {
-  margin-top: 10px;
-  font-size: 30px;
-}
-.subText {
-  color: grey;
-  margin-bottom: 20px;
 }
 .interestBox {
   height: 350px;
