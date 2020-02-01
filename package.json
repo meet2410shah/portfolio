@@ -4,7 +4,7 @@
   "description": "My Personal App",
   "main": "index.js",
   "scripts": {
-    "start": "node index.js"
+    "start": "nodemon"
   },
   "repository": {
     "type": "git",
@@ -24,7 +24,14 @@
   },
   "homepage": "https://github.com/meet2410shah/meet2410shah#readme",
   "dependencies": {
+    "config": "^3.2.5",
+    "cookie-parser": "^1.4.4",
+    "crypto": "^1.0.1",
     "ejs": "^3.0.1",
-    "express": "^4.17.1"
+    "express": "^4.17.1",
+    "googleapis": "^47.0.0",
+    "jsonwebtoken": "^8.5.1",
+    "mongoose": "^5.8.11",
+    "nodemailer": "^6.4.2"
   }
 }

@@ -80,6 +80,9 @@
   justify-content: space-between;
   margin-bottom: 40px;
 }
+.discriptionText {
+  padding-left: 150px;
+}
 .discriptionBox {
   width: 270px;
   text-align: end;
@@ -247,6 +250,11 @@
   justify-content: space-around;
   margin-top: 60px;
 }
+
+.servContainer a {
+  text-decoration: none;
+}
+
 .price {
   border: 1px solid #5d5d5d;
   margin: 40px 20px;
@@ -422,6 +430,9 @@
   .intro {
     padding: 30px 20px;
     display: block;
+  }
+  .discriptionText {
+    padding-left: 0px;
   }
   .discriptionBox {
     width: 100%;
