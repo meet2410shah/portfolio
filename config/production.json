@@ -4,7 +4,7 @@
     "DATABASE": {
       "CONNECTION_STRING": "mongodb+srv://meet2410shah:1ApalApal$$@cluster0-xxt55.mongodb.net/test?retryWrites=true&w=majority"
     },
-    "URL": "http://meet2410shah.herokuapp.com/"
+    "URL": "http://meet2410shah.herokuapp.com"
   },
   "PAYMENT": {
     "MID": "jiroxB87573793402559",
