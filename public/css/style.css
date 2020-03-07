@@ -426,6 +426,35 @@
   color: white;
 }
 
+.input_text {
+  background: transparent;
+  border: none;
+  border-radius: 24px 24px 24px 24px;
+  height: 48px;
+  width: 100%;
+  outline: none;
+  padding-left: 24px;
+  box-shadow: 0px 0px 10px 1px #aaa;
+  margin-left: 10px;
+}
+input[type="text"]::placeholder {
+  padding-left: 50px;
+}
+.input_group {
+  margin: 20px;
+}
+
+.mybtn2 {
+  border: none;
+  border-radius: 24px 24px 24px 24px;
+  height: 48px;
+  width: 300px;
+  outline: none;
+  background-color: #5cb85c;
+  box-shadow: 0px 0px 10px 1px #aaa;
+  color: white;
+}
+
 @media only screen and (max-width: 426px) {
   .intro {
     padding: 30px 20px;
