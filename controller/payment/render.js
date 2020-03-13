@@ -15,6 +15,6 @@ module.exports = (req, res) => {
     if (err) {
       return res.status(401).redirect(`/`);
     }
-    return res.render(`checkout`);
+    return res.render(`checkout`, { data: authData.data });
   });
 };
