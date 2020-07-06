@@ -1,2 +1,33 @@
 # meet2410shah
+
 My Personal App
+
+### Steps that you have to follow to upload to heroku
+
+Assuming that you have git cli installed
+
+```sh
+$ heroku login
+```
+
+Follow the steps as heroku suggests
+
+```sh
+$ git clone https://github.com/meet2410shah/meet2410shah
+```
+
+```sh
+$ heroku git:remote -a meet2410shah
+```
+
+Make changes to your local repo and push it to the remote repo. Then ...
+
+```sh
+$ git pull
+```
+
+```sh
+$ git push heroku master
+```
+
+That's it Your changes been updated to the heroku server.
