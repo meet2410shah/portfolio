@@ -21,6 +21,9 @@ $ heroku git:remote -a meet2410shah
 ```
 
 Make changes to your local repo and push it to the remote repo. Then ...
+```sh
+$ cd meet2410shah
+```
 
 ```sh
 $ git pull
