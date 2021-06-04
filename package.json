@@ -4,7 +4,8 @@
   "description": "My Personal App",
   "main": "index.js",
   "scripts": {
-    "start": "node index.js"
+    "heroku-postbuild": "cd client && npm install && npm run build",
+    "start": "nodemon index.js || node index.js"
   },
   "repository": {
     "type": "git",
@@ -31,8 +32,8 @@
     "express": "^4.17.1",
     "googleapis": "^47.0.0",
     "jsonwebtoken": "^8.5.1",
-    "mongoose": "^5.8.11",
-    "nodemailer": "^6.4.2"
+    "mongoose": "^5.12.12",
+    "nodemailer": "^6.6.1"
   },
   "devDependencies": {
     "nodemon": "^2.0.2"
