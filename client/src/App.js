@@ -72,17 +72,17 @@ function App() {
 					</div>
 					<div className="mt-5 mb-5 content-box" style={{color: "#bbb"}}>
 						<div className="row">
-							<div className="col-1"></div>
-							<div className="col-10">
+							<div className=".no-gutters col-sm-12 col-md-12 col-lg-1"></div>
+							<div className=".no-gutters col-sm-12 col-md-12 col-lg-10">
 								<div className="row">
-									<div className="col-4">
+									<div className="col-xm-12 col-sm-12 col-md-12 col-lg-4">
 										<div className="row">
-											<div className="col-3">
+											<div className="col-2 col-xs-12">
 												<div className="icon2">
 													<i className="fa fa-mobile"></i>
 												</div>
 											</div>
-											<div className="col-8">
+											<div className="col-10 col-xs-12">
 												<h4>UX/UI Design</h4>
 												<p style={{color: "#66666c"}}>
 													Hanky panky cracking goal don't get shirty with me
@@ -91,14 +91,14 @@ function App() {
 											</div>
 										</div>
 									</div>
-									<div className="col-4">
+									<div className="col-xm-12 col-sm-12 col-md-12 col-lg-4">
 										<div className="row">
-											<div className="col-3">
+											<div className="col-2 col-xs-12">
 												<div className="icon2">
 													<i className="fa fa-tv icon2"></i>
 												</div>
 											</div>
-											<div className="col-8">
+											<div className="col-10 col-xs-12">
 												<h4>Web Design</h4>
 												<p style={{color: "#66666c"}}>
 													Hanky panky cracking goal don't get shirty with me
@@ -107,14 +107,14 @@ function App() {
 											</div>
 										</div>
 									</div>
-									<div className="col-4">
+									<div className="col-xm-12 col-sm-12 col-md-12 col-lg-4">
 										<div className="row">
-											<div className="col-3">
+											<div className="col-2 col-xs-12">
 												<div className="icon2">
 													<i className="fa fa-server"></i>
 												</div>
 											</div>
-											<div className="col-8">
+											<div className="col-10 col-xs-12">
 												<h4>Backend Developer</h4>
 												<p style={{color: "#66666c"}}>
 													Hanky panky cracking goal don't get shirty with me
@@ -125,7 +125,7 @@ function App() {
 									</div>
 								</div>
 							</div>
-							<div className="col-1"></div>
+							<div className=".no-gutters col-sm-12 col-md-12 col-lg-1"></div>
 						</div>
 					</div>
 				</div>
