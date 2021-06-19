@@ -197,6 +197,11 @@ a {
 	align-items: center;
 }
 
+.icon-circular a {
+	text-decoration: none;
+	color:#66666c;
+}
+
 
 @media screen and (max-width: 768px) {
 	* {

@@ -19,9 +19,9 @@ function App() {
 						</div>
 						<div className="line"></div>
 						<div className="social">
-							<i className="fab fa-dribbble icon"></i>
+							<a href="https://dribbble.com/meet2410shah"><i className="fab fa-dribbble icon"></i></a>
 							<i className="fab fa-instagram icon"></i>
-							<i className="fab fa-linkedin-in icon"></i>
+							<a href="https://www.linkedin.com/in/meet2410shah/"><i className="fab fa-linkedin-in icon"></i></a>
 						</div>
 					</div>
 					<div className="col-md-5 col-sm-12">
@@ -143,19 +143,19 @@ function App() {
 					</div>
 					<div className="d-flex">
 						<div className="icon-circular">
-							<i className="fab fa-facebook-f"></i>
+							<a href="https://www.facebook.com/meet2410Shah"><i className="fab fa-facebook-f"></i></a>
 						</div>
 						<div className="icon-circular">
-							<i className="fab fa-twitter"></i>
+							<a href="https://twitter.com/meet2410shah"><i className="fab fa-twitter"></i></a>
 						</div>
 						<div className="icon-circular">
-							<i className="fab fa-linkedin-in"></i>
+							<a href="https://www.linkedin.com/in/meet2410shah/"><i className="fab fa-linkedin-in"></i></a>
 						</div>
 						<div className="icon-circular">
-							<i className="fab fa-dribbble"></i>
+							<a href="https://dribbble.com/meet2410shah"><i className="fab fa-dribbble"></i></a>
 						</div>
 						<div className="icon-circular">
-							<i className="fab fa-google-plus-g"></i>
+							<a href="mailto:meet2410shah@gmail.com"><i className="fab fa-google-plus-g"></i></a>
 						</div>
 					</div>
 					<div className="horizontal-line"></div>
