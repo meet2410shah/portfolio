@@ -1,6 +1,6 @@
-# meet2410shah
+# Meet Shah | Portfolio | Enhance Your Business
 
-My Personal App
+The Portfolio to showcase the skills and share the contact information
 
 ### Steps that you have to follow to upload to heroku
 
