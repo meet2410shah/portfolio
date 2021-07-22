@@ -20,7 +20,7 @@ function App() {
 						<div className="line"></div>
 						<div className="social">
 							<a href="https://dribbble.com/meet2410shah"><i className="fab fa-dribbble icon"></i></a>
-							<i className="fab fa-instagram icon"></i>
+							<a href="https://www.instagram.com/meet2410shah/"><i className="fab fa-instagram icon"></i></a>
 							<a href="https://www.linkedin.com/in/meet2410shah/"><i className="fab fa-linkedin-in icon"></i></a>
 						</div>
 					</div>
@@ -31,10 +31,10 @@ function App() {
 									<a href="#">Services</a>
 								</li>
 								<li className="nav-item">
-									<a href="#">Works</a>
+									<a href="#work">Works</a>
 								</li>
 								<li className="nav-item">
-									<a href="#">Contact</a>
+									<a href="#contact">Contact</a>
 								</li>
 							</ul>
 						</nav>
@@ -50,6 +50,7 @@ function App() {
 				</div>
 				<div
 					className="container-fluid horizontal-strip p-5 d-flex flex-column align-items-center"
+					id = "work"
 				>
 					<div className="pt-5"></div>
 					<div className="hook">
@@ -59,16 +60,16 @@ function App() {
 					<div className="pt-5"></div>
 
 					<h1 className="text-center">
-						INNOVATIVE SOLUTIONS<br />TO BOOST YOUR CREATIVE PROJECTS
+						INNOVATIVE SOLUTIONS<br />TO BOOST YOUR BUSSINESS
 					</h1>
 					<div className="long-line"></div>
 					<div className="short-line"></div>
 					<div className="mt-5 text-center" style={{ color: "#66666c"}}>
-						Burke what a load of rubbish young delinquent matie boy a blinding
-						shot <br />
-						horse play cuppa old wind up bevvy my good sir, bugger all mate that
+						The world is on the fingertip and it's time to be digital. <br />
+						I'll bring you the best technical solution to enhance your business. 
+						Sit on your chair comfortably and put all worries to me. 
 						<br />
-						ummm I'm telling starkers show off show.!
+						It's time to build it.
 					</div>
 					<div className="mt-5 mb-5 content-box" style={{color: "#bbb"}}>
 						<div className="row">
@@ -85,8 +86,7 @@ function App() {
 											<div className="col-10 col-xs-12">
 												<h4>UX/UI Design</h4>
 												<p style={{color: "#66666c"}}>
-													Hanky panky cracking goal don't get shirty with me
-													nice one bits and bobs.
+													Let's keep the power with you to make user click where you want.
 												</p>
 											</div>
 										</div>
@@ -101,8 +101,7 @@ function App() {
 											<div className="col-10 col-xs-12">
 												<h4>Web Design</h4>
 												<p style={{color: "#66666c"}}>
-													Hanky panky cracking goal don't get shirty with me
-													nice one bits and bobs.
+													Don't let your customer go away just because of poor design.
 												</p>
 											</div>
 										</div>
@@ -117,8 +116,7 @@ function App() {
 											<div className="col-10 col-xs-12">
 												<h4>Backend Developer</h4>
 												<p style={{color: "#66666c"}}>
-													Hanky panky cracking goal don't get shirty with me
-													nice one bits and bobs.
+													The worst thing we can do with the user is to keep them waiting.
 												</p>
 											</div>
 										</div>
@@ -129,6 +127,69 @@ function App() {
 						</div>
 					</div>
 				</div>
+				<div
+					className="container-fluid horizontal-strip p-5 d-flex flex-column align-items-center"
+					id="contact"
+				>
+					<div className="pt-5"></div>
+					<div className="hook">
+						<div className="circle-cover"></div>
+						<div className="circle-half-down"></div>
+					</div>
+					<div className="pt-5"></div>
+
+					<h1 className="text-center">
+						CONTACT INFORMATION
+					</h1>
+					<div className="long-line"></div>
+					<div className="short-line"></div>
+					<div className="mt-5 text-center" style={{ color: "#66666c"}}>
+						You are only one step away from your dream to see your business growing. <br />
+						Dial the number or put a mail to see the magic of technology driven solutions.
+						It's never too late if it's now.
+					</div>
+					<div className="mt-5 mb-5 content-box" style={{color: "#bbb"}}>
+						<div className="row">
+							<div className=".no-gutters col-sm-12 col-md-12 col-lg-1"></div>
+							<div className=".no-gutters col-sm-12 col-md-12 col-lg-10">
+								<div className="row">
+									<div className="col-xm-12 col-sm-12 col-md-12 col-lg-6">
+										<div className="row">
+											<div className="col-2 col-xs-12">
+												<div className="icon2" style={{transform: "rotate(90deg)"}}>
+													<i className="fa fa-phone"></i>
+												</div>
+											</div>
+											<div className="col-10 col-xs-12">
+												<h4>+91 91 7385 7172</h4>
+												<p style={{color: "#66666c"}}>
+													Don't wait for your compititors<br/> to call me first.
+												</p>
+											</div>
+										</div>
+									</div>
+									<div className="col-xm-12 col-sm-12 col-md-12 col-lg-6">
+										<div className="row">
+											<div className="col-2 col-xs-12">
+												<div className="icon2">
+													<i className="fa fa-envelope"></i>
+												</div>
+											</div>
+											<div className="col-10 col-xs-12">
+												<h4>meet2410shah@gmail.com</h4>
+												<p style={{color: "#66666c"}}>
+													Type out a few words to see your dream comes true.
+												</p>
+											</div>
+										</div>
+									</div>
+								</div>
+							</div>
+							<div className=".no-gutters col-sm-12 col-md-12 col-lg-1"></div>
+						</div>
+					</div>
+				</div>
+				
 				<div
 					className="container-fluid horizontal-strip d-flex justify-content-center flex-column align-items-center pt-5"
 				>
@@ -160,7 +221,7 @@ function App() {
 					</div>
 					<div className="horizontal-line"></div>
 					<div className="copyright-footer mb-5">
-						Copyright <i className="far fa-copyright"></i> 2020 Meet Shah
+						Copyright <i className="far fa-copyright"></i> 2021 Meet Shah
 					</div>
 				</div>
 			</div>

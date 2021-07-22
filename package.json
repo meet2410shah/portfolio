@@ -1,7 +1,7 @@
 {
   "name": "meet2410shah",
   "version": "1.0.0",
-  "description": "My Personal App",
+  "description": "Meet Shah Portfolio",
   "main": "index.js",
   "scripts": {
     "heroku-postbuild": "cd client && npm install && npm run build",
@@ -12,30 +12,23 @@
     "url": "git+https://github.com/meet2410shah/meet2410shah.git"
   },
   "keywords": [
-    "Meet",
-    "Shah",
     "Portfolio",
-    "Web",
-    "App"
+    "Meet Shah",
+    "Web Developer",
+    "Web Designer",
+    "React Developer",
+    "Node JS Developer"
   ],
-  "author": "MEET",
+  "author": "Meet Shah",
   "license": "MIT",
   "bugs": {
     "url": "https://github.com/meet2410shah/meet2410shah/issues"
   },
   "homepage": "https://github.com/meet2410shah/meet2410shah#readme",
   "dependencies": {
-    "config": "^3.2.5",
-    "cookie-parser": "^1.4.4",
-    "crypto": "^1.0.1",
-    "ejs": "^3.0.1",
-    "express": "^4.17.1",
-    "googleapis": "^47.0.0",
-    "jsonwebtoken": "^8.5.1",
-    "mongoose": "^5.12.12",
-    "nodemailer": "^6.6.1"
+    "express": "^4.17.1"
   },
   "devDependencies": {
-    "nodemon": "^2.0.2"
+    "nodemon": "^2.0.12"
   }
 }
