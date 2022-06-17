@@ -1,10 +1,12 @@
 * {
 	font-family: 'Poppins', sans-serif;
 }
+
 ._outer_container {
 	background-color: #66666c;
 	padding: 8px;
 }
+
 ._container {
 	background-color: #434349;
 	border-radius: 10px;
@@ -12,10 +14,12 @@
 	padding: 0px;
 	overflow: hidden;
 }
+
 nav ul {
 	list-style: none;
 	display: flex;
 }
+
 nav ul li {
 	display: flex;
 	flex-direction: column;
@@ -23,16 +27,19 @@ nav ul li {
 	margin: 16px;
 	margin-top: 32px;
 }
+
 nav ul li a {
 	color: #999999;
 	padding: 5px;
 	font-size: 22px;
 	transition: 0.1s ease all;
 }
+
 nav ul li:hover a {
 	text-decoration: none;
 	color: white;
 }
+
 nav ul li::after {
 	content: '';
 	border: 1px solid #999999;
@@ -41,26 +48,31 @@ nav ul li::after {
 	border-radius: 50%;
 	transition: 0.1s ease all;
 }
+
 nav ul li:hover::after {
 	content: '';
 	border: 4px solid #fff;
 	width: 8px;
 	border-radius: 4px;
 }
+
 .active::after {
 	content: '';
 	border: 4px solid #fff;
 	width: 8px;
 	border-radius: 4px;
 }
+
 .active a {
 	text-decoration: none;
 	color: white;
 }
+
 .intro {
 	font-size: 28px;
 	text-align: left;
 }
+
 .intro-description-title {
 	margin-top: 80px;
 	margin-bottom: 20px;
@@ -68,16 +80,17 @@ nav ul li:hover::after {
 	text-align: left;
 }
 
+.content-box {
+	text-align: left;
+}
+
+/* Smiling Hook */
 .hook {
 	background-color: #d7d7d7;
 	height: 50px;
 	width: 50px;
 	padding: 10px 0px 0px 10px;
 	border-radius: 0px 40px 40px 40px;
-}
-
-.content-box {
-	text-align: left;
 }
 
 .circle-cover {
@@ -153,6 +166,7 @@ nav ul li:hover::after {
 	width: 100%;
 	margin-top: 80px;
 }
+
 .copyright-footer {
 	margin-top: 40px;
 	color: #66666c;
@@ -176,6 +190,7 @@ nav ul li:hover::after {
 	background-color: #999999;
 	color: #282836;
 }
+
 a {
 	text-decoration: none !important;
 }
@@ -184,6 +199,7 @@ a {
 	border-top: 2px solid #999999;
 	width: 250px;
 }
+
 .short-line {
 	margin-top: 4px;
 	border-top: 2px solid #999999;
@@ -199,7 +215,26 @@ a {
 
 .icon-circular a {
 	text-decoration: none;
-	color:#66666c;
+	color: #66666c;
+}
+
+/* Custom Button for the entire project */
+.custom-btn {
+	background-color: #d7d7d7;
+	font-size: 18px;
+	color: #434349;
+	border: none;
+	outline: none;
+	border-radius: 8px;
+	height: 50px;
+	width: 180px;
+	display: inline-block;
+	margin-top: 10px;
+}
+
+.custom-btn:hover {
+	background-color: #77777c;
+	color: #fff;
 }
 
 
@@ -207,10 +242,12 @@ a {
 	* {
 		font-family: 'Poppins', sans-serif;
 	}
+
 	._outer_container {
 		background-color: #66666c;
 		padding: 8px;
 	}
+
 	._container {
 		background-color: #434349;
 		border-radius: 10px;
@@ -218,13 +255,16 @@ a {
 		padding: 0px;
 		overflow: hidden;
 	}
+
 	nav {
 		display: none;
 	}
+
 	nav ul {
 		list-style: none;
 		display: flex;
 	}
+
 	nav ul li {
 		display: flex;
 		flex-direction: column;
@@ -232,16 +272,19 @@ a {
 		margin: 16px;
 		margin-top: 32px;
 	}
+
 	nav ul li a {
 		color: #999999;
 		padding: 5px;
 		font-size: 22px;
 		transition: 0.1s ease all;
 	}
+
 	nav ul li:hover a {
 		text-decoration: none;
 		color: white;
 	}
+
 	nav ul li::after {
 		content: '';
 		border: 1px solid #999999;
@@ -250,27 +293,32 @@ a {
 		border-radius: 50%;
 		transition: 0.1s ease all;
 	}
+
 	nav ul li:hover::after {
 		content: '';
 		border: 4px solid #fff;
 		width: 8px;
 		border-radius: 4px;
 	}
+
 	.active::after {
 		content: '';
 		border: 4px solid #fff;
 		width: 8px;
 		border-radius: 4px;
 	}
+
 	.active a {
 		text-decoration: none;
 		color: white;
 	}
+
 	.intro {
 		font-size: 28px;
 		text-align: left;
 		margin-left: 20px;
 	}
+
 	.intro-description-title {
 		margin-top: 80px;
 		margin-left: 20px;
@@ -278,7 +326,7 @@ a {
 		color: #a3a3a3;
 		text-align: left;
 	}
-	
+
 	.hook {
 		background-color: #d7d7d7;
 		height: 50px;
@@ -286,35 +334,35 @@ a {
 		padding: 10px 0px 0px 10px;
 		border-radius: 0px 40px 40px 40px;
 	}
-	
+
 	.content-box {
 		text-align: left;
 	}
-	
+
 	.circle-cover {
 		position: absolute;
 		height: 15px;
 		width: 30px;
 		background-color: #d7d7d7;
 	}
-	
+
 	.circle-half-down {
 		height: 30px;
 		width: 30px;
 		border-radius: 50%;
 		background-color: #434349;
 	}
-	
+
 	.box-intro {
 		padding-left: 50px;
 		padding-top: 50px;
 		padding-bottom: 50px;
 	}
-	
+
 	.social {
 		text-align: left;
 	}
-	
+
 	.intro-title {
 		margin-top: 50px;
 		font-size: 80px;
@@ -322,7 +370,7 @@ a {
 		font-weight: 400;
 		text-align: left;
 	}
-	
+
 	.line {
 		border: 2px solid #999999;
 		border-radius: 2px;
@@ -330,19 +378,19 @@ a {
 		margin: 10px;
 		margin-top: 40px;
 	}
-	
+
 	.icon {
 		font-size: 20px;
 		margin: 10px;
 		margin-top: 40px;
 		color: #999999;
 	}
-	
+
 	.horizontal-strip {
 		margin-top: 60px;
 		background-color: #282836;
 	}
-	
+
 	.icon-circular {
 		height: 44px;
 		width: 44px;
@@ -354,21 +402,22 @@ a {
 		margin: 10px;
 		color: #999999;
 	}
-	
+
 	.icon-circular:hover {
 		background-color: #434349;
 	}
-	
+
 	.horizontal-line {
 		border-top: 1px solid #434349;
 		width: 100%;
 		margin-top: 80px;
 	}
+
 	.copyright-footer {
 		margin-top: 40px;
 		color: #66666c;
 	}
-	
+
 	.circular-downward {
 		height: 60px;
 		width: 60px;
@@ -382,30 +431,32 @@ a {
 		color: #66666c;
 		text-decoration: none;
 	}
-	
+
 	.circular-downward:hover {
 		background-color: #999999;
 		color: #282836;
 	}
+
 	a {
 		text-decoration: none !important;
 	}
-	
+
 	.long-line {
 		border-top: 2px solid #999999;
 		width: 250px;
 	}
+
 	.short-line {
 		margin-top: 4px;
 		border-top: 2px solid #999999;
 		width: 150px;
 	}
-	
+
 	.icon2 {
 		font-size: 30px;
 		display: flex;
 		justify-content: center;
 		align-items: center;
 	}
-	
+
 }

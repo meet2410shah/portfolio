@@ -31,7 +31,7 @@ export default function Contact() {
                                     </div>
                                 </div>
                                 <div className="col-10 col-xs-12">
-                                    <h4>+91 91 7385 7172</h4>
+                                    <h4>+91 99 9999 9999</h4>
                                     <p style={{color: "#66666c"}}>
                                         Don't wait for your compititors<br/> to call me first.
                                     </p>

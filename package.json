@@ -5,20 +5,13 @@
   "main": "index.js",
   "scripts": {
     "heroku-postbuild": "cd client && npm install && npm run build",
-    "start": "nodemon index.js || node index.js"
+    "start": "node index.js"
   },
   "repository": {
     "type": "git",
     "url": "git+https://github.com/meet2410shah/meet2410shah.git"
   },
-  "keywords": [
-    "Portfolio",
-    "Meet Shah",
-    "Web Developer",
-    "Web Designer",
-    "React Developer",
-    "Node JS Developer"
-  ],
+  "keywords": [],
   "author": "Meet Shah",
   "license": "MIT",
   "bugs": {

@@ -3,6 +3,7 @@ import './App.css';
 import Home from './containers/Home/Home';
 import Services from './containers/Services/Services';
 import Contact from './containers/Contact/Contact';
+import Community from './containers/Community/Community';
 import Footer from './containers/Footer/Footer';
 
 function App() {
@@ -13,6 +14,7 @@ function App() {
 				<Home />
 				<Services />
 				<Contact />
+				<Community />
 				<Footer />
 			</div>
 		</div>

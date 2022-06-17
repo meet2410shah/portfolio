@@ -29,7 +29,7 @@ export default function Footer() {
         </div>
         <div className="horizontal-line"></div>
         <div className="copyright-footer mb-5">
-            Copyright <i className="far fa-copyright"></i> 2021 Meet Shah
+            Copyright <i className="far fa-copyright"></i> 2022 Meet Shah
         </div>
     </div>);
 }
