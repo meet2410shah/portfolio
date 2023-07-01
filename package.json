@@ -1,27 +1,27 @@
 {
-  "name": "meet2410shah",
-  "version": "1.0.0",
-  "description": "Meet Shah Portfolio",
-  "main": "index.js",
-  "scripts": {
-    "heroku-postbuild": "cd client && npm install && npm run build",
-    "start": "node index.js"
-  },
-  "repository": {
-    "type": "git",
-    "url": "git+https://github.com/meet2410shah/meet2410shah.git"
-  },
-  "keywords": [],
-  "author": "Meet Shah",
-  "license": "MIT",
-  "bugs": {
-    "url": "https://github.com/meet2410shah/meet2410shah/issues"
-  },
-  "homepage": "https://github.com/meet2410shah/meet2410shah#readme",
-  "dependencies": {
-    "express": "^4.17.1"
-  },
-  "devDependencies": {
-    "nodemon": "^2.0.12"
-  }
+	"name": "meet2410shah",
+	"version": "2.0.0",
+	"description": "Meet Shah Portfolio",
+	"main": "index.js",
+	"scripts": {
+		"heroku-postbuild": "cd client && npm install && npm run build",
+		"start": "node index.js"
+	},
+	"repository": {
+		"type": "git",
+		"url": "git+https://github.com/meet2410shah/meet2410shah.git"
+	},
+	"keywords": [],
+	"author": "Meet Shah",
+	"license": "MIT",
+	"bugs": {
+		"url": "https://github.com/meet2410shah/meet2410shah/issues"
+	},
+	"homepage": "https://github.com/meet2410shah/meet2410shah#readme",
+	"dependencies": {
+		"express": "^4.17.1"
+	},
+	"devDependencies": {
+		"nodemon": "^2.0.22"
+	}
 }

@@ -1,0 +1,24 @@
+{
+	"SERVER": {
+		"PORT": 3000,
+		"DATABASE": {
+			"CONNECTION_STRING": "mongodb+srv://meet2410shah:1ApalApal$$@cluster0-xxt55.mongodb.net/test?retryWrites=true&w=majority"
+		},
+		"URL": "http://meet2410shah.herokuapp.com/test"
+	},
+	"PAYMENT": {
+		"MID": "jiroxB87573793402559",
+		"MKEY": "q72PQroU4CfDmrOi"
+	},
+	"MAIL": {
+		"EMAIL": "meet2410shah@gmail.com",
+		"CLIENT_ID": "695104305910-eojpt2n2lpkgp53bv57n5moi1qeadgjp.apps.googleusercontent.com",
+		"CLIENT_SECRET": "kL-Lwivlx9UyiYcQ9GjTB9Xx",
+		"REDIRECT_URL": "https://developers.google.com/oauthplayground",
+		"REFRESH_TOKEN": "1//04neoiCk4ls4mCgYIARAAGAQSNwF-L9IrtvSH-4veJ-E4byez4qjbaxxPWDRM0-y2PiBOsI1rF7Fjy0Rp35UZReP9NM84Zk58QBs"
+	},
+	"COOKIES": {
+		"DURATION": 3000000,
+		"SECRET_KEY": "MSEHEATH"
+	}
+}
