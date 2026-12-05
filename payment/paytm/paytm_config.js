@@ -1,9 +1,9 @@
 module.exports = {
   paytm_config: {
-    MID: "jiroxB87573793402559",
-    WEBSITE: "DEFAULT",
-    CHANNEL_ID: "WEB",
-    INDUSTRY_TYPE_ID: "Retail",
-    MERCHANT_KEY: "q72PQroU4CfDmrOi"
+    MID: process.env.PAYTM_MID || "",
+    WEBSITE: process.env.PAYTM_WEBSITE || "DEFAULT",
+    CHANNEL_ID: process.env.PAYTM_CHANNEL_ID || "WEB",
+    INDUSTRY_TYPE_ID: process.env.PAYTM_INDUSTRY_TYPE_ID || "Retail",
+    MERCHANT_KEY: process.env.PAYTM_MKEY || ""
   }
 };
