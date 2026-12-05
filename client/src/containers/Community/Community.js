@@ -4,7 +4,7 @@ export default function Community() {
 	return (
 		<div
 			className="container-fluid horizontal-strip p-5 d-flex flex-column align-items-center"
-			id="contact"
+			id="community"
 		>
 			<div className="pt-5"></div>
 			<div className="hook">
@@ -21,24 +21,22 @@ export default function Community() {
 			</div>
 			<div className="mt-5 mb-5 content-box" style={{ color: '#bbb' }}>
 				<div className="row">
-					<div className=".no-gutters col-sm-12 col-md-12 col-lg-1"></div>
-					<div className=".no-gutters col-sm-12 col-md-12 col-lg-10">
+					<div className="col-sm-12 col-md-12 col-lg-1"></div>
+					<div className="col-sm-12 col-md-12 col-lg-10">
 						<div className="row">
-							<div className="col-xm-12 col-sm-12 col-md-12 col-lg-6">
-								<form>
-									<Link to="/login">
-										<button className="custom-btn">Login</button>
-									</Link>
-								</form>
+							<div className="col-12 col-lg-6 d-flex justify-content-center">
+								<Link to="/login" className="custom-btn">
+									Login
+								</Link>
 							</div>
-							<div className="col-xm-12 col-sm-12 col-md-12 col-lg-6">
-								<form>
-									<button className="custom-btn">Register</button>
-								</form>
+							<div className="col-12 col-lg-6 d-flex justify-content-center">
+								<Link to="/register" className="custom-btn">
+									Register
+								</Link>
 							</div>
 						</div>
 					</div>
-					<div className=".no-gutters col-sm-12 col-md-12 col-lg-1"></div>
+					<div className="col-sm-12 col-md-12 col-lg-1"></div>
 				</div>
 			</div>
 		</div>
