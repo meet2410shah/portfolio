@@ -1,0 +1,27 @@
+{
+  "SERVER": {
+    "PORT": "PORT",
+    "URL": "SERVER_URL",
+    "DATABASE": {
+      "CONNECTION_STRING": "MONGODB_URI"
+    }
+  },
+  "PAYMENT": {
+    "MID": "PAYTM_MID",
+    "MKEY": "PAYTM_MKEY"
+  },
+  "MAIL": {
+    "EMAIL": "MAIL_EMAIL",
+    "CLIENT_ID": "MAIL_CLIENT_ID",
+    "CLIENT_SECRET": "MAIL_CLIENT_SECRET",
+    "REDIRECT_URL": "MAIL_REDIRECT_URL",
+    "REFRESH_TOKEN": "MAIL_REFRESH_TOKEN"
+  },
+  "COOKIES": {
+    "DURATION": {
+      "__name": "COOKIE_DURATION",
+      "__format": "number"
+    },
+    "SECRET_KEY": "COOKIE_SECRET_KEY"
+  }
+}
