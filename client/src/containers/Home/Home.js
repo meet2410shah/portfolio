@@ -3,6 +3,15 @@ import Contact from '../Contact/Contact';
 import Community from '../Community/Community';
 import Footer from '../Footer/Footer';
 import React from 'react';
+import { Link } from 'react-router-dom';
+
+function scrollToSection(event, sectionId) {
+	event.preventDefault();
+	const el = document.getElementById(sectionId);
+	if (el) {
+		el.scrollIntoView({ behavior: 'smooth' });
+	}
+}
 
 export default function Home() {
 	return (
@@ -35,13 +44,20 @@ export default function Home() {
 					<nav>
 						<ul>
 							<li className="nav-item active">
-								<a href="/">Services</a>
+								<Link to="/">Services</Link>
 							</li>
 							<li className="nav-item">
-								<a href="#work">Works</a>
+								<a href="#work" onClick={(e) => scrollToSection(e, 'work')}>
+									Works
+								</a>
 							</li>
 							<li className="nav-item">
-								<a href="#contact">Contact</a>
+								<a
+									href="#contact"
+									onClick={(e) => scrollToSection(e, 'contact')}
+								>
+									Contact
+								</a>
 							</li>
 						</ul>
 					</nav>
