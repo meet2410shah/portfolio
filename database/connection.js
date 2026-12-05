@@ -1,20 +1,31 @@
-`use strict`;
-const mongoose = require(`mongoose`);
-const config = require(`config`);
-const CONNECTION_URL = config.get(`SERVER.DATABASE.CONNECTION_STRING`);
+'use strict';
 
-// ES6 Promises
-mongoose.Promise = global.Promise;
+const mongoose = require('mongoose');
+const config = require('config');
 
-mongoose.set(`useNewUrlParser`, true);
-mongoose.set(`useFindAndModify`, false);
-mongoose.set(`useCreateIndex`, true);
-mongoose.set(`useUnifiedTopology`, true);
-mongoose
-  .connect(CONNECTION_URL, { useNewUrlParser: true })
-  .then(() => {
-    console.log("Database Connection Successful");
-  })
-  .catch(err => {
-    console.log("ERROR:", err);
-  });
+/**
+ * Connect to MongoDB using MONGODB_URI (or config SERVER.DATABASE.CONNECTION_STRING).
+ * Returns true when connected, or false if the URI is missing or connection fails.
+ */
+async function connectDatabase() {
+	const connectionUrl =
+		process.env.MONGODB_URI || config.get('SERVER.DATABASE.CONNECTION_STRING');
+
+	if (!connectionUrl) {
+		console.warn(
+			'Database not configured: set MONGODB_URI in .env to connect to MongoDB Atlas.'
+		);
+		return false;
+	}
+
+	try {
+		await mongoose.connect(connectionUrl);
+		console.log('Database Connection Successful');
+		return true;
+	} catch (err) {
+		console.error('Database Connection Error:', err.message);
+		return false;
+	}
+}
+
+module.exports = { connectDatabase };
