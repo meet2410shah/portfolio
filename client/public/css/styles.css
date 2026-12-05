@@ -228,13 +228,54 @@ a {
 	border-radius: 8px;
 	height: 50px;
 	width: 180px;
-	display: inline-block;
+	display: inline-flex;
+	align-items: center;
+	justify-content: center;
+	cursor: pointer;
 	margin-top: 10px;
+	transition: background-color 0.15s ease, color 0.15s ease;
 }
 
 .custom-btn:hover {
 	background-color: #77777c;
 	color: #fff;
+}
+
+/* Auth Pages (Login / Register) */
+.auth-page {
+	min-height: calc(100vh - 16px);
+	background-color: #282836;
+}
+
+.auth-card {
+	width: 100%;
+	max-width: 440px;
+	background-color: #434349;
+	padding: 32px;
+	border-radius: 10px;
+}
+
+.auth-input {
+	background-color: #282836;
+	border: 1px solid #66666c;
+	color: #ffffff;
+}
+
+.auth-input:focus {
+	background-color: #282836;
+	border-color: #d7d7d7;
+	color: #ffffff;
+	box-shadow: none;
+}
+
+.auth-back-link,
+.auth-switch-link {
+	color: #d7d7d7;
+}
+
+.auth-back-link:hover,
+.auth-switch-link:hover {
+	color: #ffffff;
 }
 
 

@@ -5,26 +5,35 @@ import {
 	Route,
 	createRoutesFromElements,
 	RouterProvider,
+	Outlet,
+	Navigate,
 } from 'react-router-dom';
 
 import Home from './containers/Home/Home';
+import AuthPage from './containers/Auth/AuthPage';
+
+function AppLayout() {
+	return (
+		<div className="App">
+			<div className="container-fluid _outer_container">
+				<div className="container-fluid _container">
+					<Outlet />
+				</div>
+			</div>
+		</div>
+	);
+}
 
 const router = createBrowserRouter(
 	createRoutesFromElements(
-		<Route>
+		<Route element={<AppLayout />}>
+			<Route path="/" element={<Home />} />
+			<Route path="/login" element={<AuthPage key="login" mode="login" />} />
 			<Route
-				path="/"
-				element={
-					<div className="App">
-						<div className="container_fluid _outer_container">
-							<div className="container-fluid _container">
-								<Home />
-							</div>
-						</div>
-					</div>
-				}
+				path="/register"
+				element={<AuthPage key="register" mode="register" />}
 			/>
-			<Route path="/login" element={<h1>Login Page</h1>} />
+			<Route path="*" element={<Navigate to="/" replace />} />
 		</Route>
 	)
 );
