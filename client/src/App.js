@@ -1,7 +1,7 @@
 import './App.css';
 
 import {
-	createBrowserRouter,
+	createHashRouter,
 	Route,
 	createRoutesFromElements,
 	RouterProvider,
@@ -24,7 +24,7 @@ function AppLayout() {
 	);
 }
 
-const router = createBrowserRouter(
+const router = createHashRouter(
 	createRoutesFromElements(
 		<Route element={<AppLayout />}>
 			<Route path="/" element={<Home />} />
